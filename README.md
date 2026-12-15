@@ -34,6 +34,31 @@ The Great Calculator is a Next.js application that provides an interactive, acce
 
 4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+### NixOS
+
+On NixOS (or any system with Nix installed), skip the manual prerequisites and use the flake:
+
+1. Enter the development shell with Node.js, pnpm and the Playwright browser dependencies:
+
+   ```bash
+   nix develop
+   ```
+
+2. Install dependencies and run the development server as usual:
+
+   ```bash
+   pnpm install
+   pnpm run dev
+   ```
+
+3. To build the static export as a Nix package (the first build prints the dependency hash required in `flake.nix`):
+
+   ```bash
+   nix build
+   ```
+
+The build output is exposed as the `thegreatcalculator` package and linked as `./result`.
+
 ## 📝 Available Scripts
 
 - `pnpm dev` - Start the Next.js development server

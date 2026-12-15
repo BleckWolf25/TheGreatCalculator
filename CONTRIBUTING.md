@@ -70,6 +70,8 @@ This project is built using **Next.js**, **React**, **Tailwind CSS**, **TypeScri
 - **pnpm** 9.0.0 or higher
 - **Git**
 
+**NixOS users:** run `nix develop` in the repository root to get Node.js, pnpm and the Playwright browser dependencies from `flake.nix` instead of installing them manually.
+
 ### Setting Up Your Workspace
 
 1. **Clone the repository:**
