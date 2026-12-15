@@ -46,3 +46,7 @@ pnpm-debug.log*
 # Playwright
 playwright-report/
 test-results/
+
+# Nix
+/result
+/result-*
